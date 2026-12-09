@@ -155,6 +155,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   // 独立游戏页要把画面撑满 —— 这几种页面都隐藏两侧栏
   const showProfile =
     pathname !== '/about' &&
+    pathname !== '/ruankao' &&
     !pathname.startsWith('/post/') &&
     !pathname.startsWith('/game/')
 
@@ -179,6 +180,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <Link to="/tools">导航</Link>
           {/* 记事本是私密内容：入口仅登录后可见，未登录直接访问 /notes 也会被登录墙拦住 */}
           {user && <Link to="/notes">记事本</Link>}
+          {user && <Link to="/ruankao">软考打卡</Link>}
           {/* 简历页桌面端走左侧 ProfileCard 的「个人简历」，移动端侧栏被隐藏，这里补一个入口 */}
           <Link to="/about" className="nav-about">简历</Link>
           {/* <Link to="/tools">工具</Link> */}

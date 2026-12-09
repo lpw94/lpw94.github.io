@@ -9,6 +9,7 @@ import Cinema from './pages/Cinema'
 import Tools from './pages/Tools'
 import Toolbox from './pages/Toolbox'
 import Notes from './pages/Notes'
+import Ruankao from './pages/Ruankao'
 import Admin from './pages/Admin'
 import ResetPassword from './pages/ResetPassword'
 import JimaoGame from './pages/JimaoGame'
@@ -40,6 +41,7 @@ export default function App() {
           {/* 书签已合并进 /tools 常用导航页，旧链接统一跳转过去 */}
           <Route path="/bookmarks" element={<Navigate to="/tools" replace />} />
           <Route path="/notes" element={<Notes />} />
+          <Route path="/ruankao" element={<Ruankao />} />
           <Route path="/admin" element={<Admin />} />
           <Route path="/reset-password" element={<ResetPassword />} />
         </Routes>
